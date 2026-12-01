@@ -1,0 +1,50 @@
+.leaflet-container {
+    background: #111;
+}
+
+.leaflet-popup * {
+    background: #111;
+    color: #eee;
+}
+
+.leaflet-tile-pane {
+    filter: contrast(1000%) saturate(75%) brightness(50%);
+    opacity: 50%;
+}
+
+.leaflet-control, .leaflet-bar a {
+    background: #222;
+    color: #eee;
+    border: none;
+}
+
+.saBody {
+    background: #111;
+    color: #eee;
+}
+
+.normLink {
+    color: #9898dd !important;
+}
+
+#saOverlayButtons div {
+    background: #222;
+    color: #eee;
+}
+
+#saOverlayButtons div:hover {
+    color: #222;
+}
+
+#planList {
+    background: #222;
+}
+
+#planList option {
+    background: #222;
+    color: #eee;
+}
+
+.saPlanHeader, .saPlanTable {
+    color: #000;
+}
