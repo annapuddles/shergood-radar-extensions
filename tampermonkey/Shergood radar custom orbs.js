@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Shergood radar custom orbs
 // @namespace    http://tampermonkey.net/
-// @version      2026-02-21
+// @version      2026-12-01
 // @description  Adds custom orbs to the map
 // @author       Annabelle Puddles
 // @match        *://*.shergoodaviation.com/radar.php*
@@ -15,12 +15,9 @@
 const CUSTOM_ORBS = [
     // Mainland
     {gx: 1024, gy: 987, x: 95, y: 238}, // Crystal
-    {gx: 1043, gy: 984, x: 184, y: 64}, // Schwiegermutter
     {gx: 1134, gy: 1037, x: 199, y: 57}, // Playa Del Agua
     {gx: 1134, gy: 1046, x: 85, y: 27}, // Montbard
     {gx: 1004, gy: 995, x: 7, y: 182}, // Kelham
-    {gx: 1042, gy: 985, x: 65, y: 230}, // Backdoor
-    {gx: 1086, gy: 1002, x: 26, y: 143}, // Hexadecimal
     {gx: 1122, gy: 1066, x: 198, y: 209}, // Padan
     {gx: 1028, gy: 1002, x: 14, y: 104}, // Huron
     {gx: 1008, gy: 1021, x: 30, y: 58}, // Agrius
@@ -29,6 +26,9 @@ const CUSTOM_ORBS = [
     // Bellisseria
     {gx: 1086, gy: 1009, x: 135, y: 232}, // Malvinas Boxes
     {gx: 1043, gy: 982, x: 235, y: 77}, //Paydirt
+    {gx: 1043, gy: 984, x: 184, y: 64}, // Schwiegermutter
+    {gx: 1042, gy: 985, x: 65, y: 230}, // Backdoor
+
 ];
 
 window.buildOrbList = function() {
